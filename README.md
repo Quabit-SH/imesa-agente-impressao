@@ -12,7 +12,7 @@ Programa para Windows que liga as impressoras térmicas do restaurante ao iMesa.
 
 ## Como instalar
 
-1. Acesse a página de [Releases](../../releases/latest) e baixe o arquivo `iMesa-AgenteImpressao-Setup-0.1.3.exe`.
+1. Acesse a página de [Releases](../../releases/latest) e baixe o arquivo `iMesa-AgenteImpressao-Setup-0.1.4.exe`.
 2. Execute o arquivo baixado.
 3. Durante o piloto, o Windows pode mostrar o aviso "editor desconhecido". Isso é esperado. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 4. No painel do iMesa, vá em **Configurações → Agente de impressão** e gere o código de pareamento. Digite esse código no programa quando ele pedir.
@@ -24,13 +24,13 @@ Programa para Windows que liga as impressoras térmicas do restaurante ao iMesa.
 Para ter certeza de que o arquivo baixado está íntegro, abra o PowerShell na pasta do download e rode:
 
 ```powershell
-(Get-FileHash .\iMesa-AgenteImpressao-Setup-0.1.3.exe).Hash
+(Get-FileHash .\iMesa-AgenteImpressao-Setup-0.1.4.exe).Hash
 ```
 
 O resultado deve ser igual a:
 
 ```
-66f1fc4d61989c9f9a4a935fc10ef52b6a08fc257335c8490e116f170fbebebf
+84992d329a1caf15edc512393f166030edb1e3a2b28c668dd4d1844325d30135
 ```
 
 ## Suporte
